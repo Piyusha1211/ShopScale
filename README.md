@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # ShopScale
 ### Distributed Product Search & Intelligent Inventory Management System
@@ -93,3 +94,7 @@ production-grade distributed databases.
 - Improved demand forecasting
 - Authentication and authorization
 - Monitoring and logging
+=======
+# ShopScale
+Python-based distributed product search and intelligent inventory management system demonstrating caching, indexing, replication, fault tolerance and concurrency.
+>>>>>>> ab35f2d31cc9fd523fcfd8416d383466ea09eb79
