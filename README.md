@@ -45,6 +45,34 @@ using the product index.
 Inventory operations use locks to prevent unsafe
 concurrent updates.
 
+## Project Screenshots
+
+### 1. ShopScale Home Screen
+The main application interface displaying all available features.
+
+![ShopScale Home Screen](images/home.png)
+
+---
+
+### 2. Product Search
+Demonstration of keyword-based product searching using the inverted index.
+
+![Product Search](images/search.png)
+
+---
+
+### 3. Server Status
+Displays the status of all three simulated server nodes.
+
+![Server Status](images/server-status.png)
+
+---
+
+### 4. Concurrent Customer Simulation
+Demonstrates multiple customers attempting purchases simultaneously with inventory synchronization.
+
+![Concurrent Customer Demo](images/concurrency.png)
+
 ## How to Run
 
 Clone the repository.
